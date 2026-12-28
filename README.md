@@ -51,14 +51,14 @@ Documents and registers for a B.V.:
 
 ## Software Developer
 
-[Swift Institute](https://github.com/swift-institute): Swift packages in layers: [swift-atoms](https://github.com/swift-atoms), [swift-molecules](https://github.com/swift-molecules), [swift-standards](https://github.com/swift-standards) and [swift-compositions](https://github.com/swift-compositions).
+[rule.codes](https://github.com/rule-codes): open Swift packages, from the smallest type to a server, made to work together.
 
 | Package | What it does |
 |---|---|
-| [swift-pdf](https://github.com/swift-compositions/swift-pdf) | PDF from HTML and Markdown |
-| [swift-html](https://github.com/swift-compositions/swift-html) | HTML, CSS and SVG as Swift types, following the WHATWG and W3C specs |
-| [swift-file-system](https://github.com/swift-compositions/swift-file-system) | Filesystem operations: scoped handles, atomic writes, zero-copy reads |
-| [swift-io-kernel](https://github.com/swift-compositions/swift-io-kernel) | Async I/O executor for blocking system calls |
+| [pdf](https://github.com/rule-codes/pdf) | PDF from HTML |
+| [html](https://github.com/rule-codes/html) | HTML pages in Swift |
+| [file-system](https://github.com/rule-codes/file-system) | Reads, writes, lists, copies, moves and deletes files, without half-written files |
+| [io](https://github.com/rule-codes/io) | I/O operations as one value, with the executor they run on |
 
 ### Agent tooling
 - **[Birdwatch](https://coenttb.com/birdwatch)** (Mac): a menu bar app that finds stuck Swift and Xcode processes. Released and for sale, with licensing, checkout and terms.
