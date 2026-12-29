@@ -35,10 +35,6 @@ A statute as it reads for you. You answer its questions, or confirm answers draw
 - The objection period against a tax assessment or benefits decision: its last day, and whether an objection is in time, excusably late, or too late (Awb)
 - Tax collection (invordering)
 
-### Apps
-- **Kees** (Mac): names documents and updates their metadata (such as letter dates, identifiers, senders, addressees) using local AI;
-- **Laurie** (Mac, iPhone): collects documents from Dutch government, pension, insurer and bank portals. Proactively informs you of missing documents, due dates, and other actionable information.
-
 ### Corporate housekeeping
 Documents and registers for a B.V.:
 
